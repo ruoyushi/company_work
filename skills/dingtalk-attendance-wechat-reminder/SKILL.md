@@ -48,6 +48,7 @@ export DWS_BIN="/full/path/to/dws"
 ```text
 钉钉开发者平台 -> 更多 -> 基本信息 -> CLI 访问管理
 ```
+<img width="2878" height="1852" alt="image" src="https://github.com/user-attachments/assets/9a2dc1d9-73eb-4e77-b673-2cf2a687d03c" />
 
 管理员需要确认：
 
