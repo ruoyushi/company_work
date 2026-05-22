@@ -1,0 +1,12 @@
+.DS_Store
+.local/
+.agents/
+.codex/
+*.pyc
+__pycache__/
+
+# Never commit local secrets.
+secrets/
+*.secret
+*sendkey*
+*token*

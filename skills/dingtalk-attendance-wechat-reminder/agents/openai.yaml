@@ -1,0 +1,4 @@
+interface:
+  display_name: "钉钉考勤微信提醒"
+  short_description: "每天检查钉钉下班卡并通过微信提醒"
+  default_prompt: "Use $dingtalk-attendance-wechat-reminder to set up a daily DingTalk attendance check with WeChat reminders."
